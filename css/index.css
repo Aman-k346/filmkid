@@ -1,6 +1,11 @@
+@font-face {
+  font-family: Generic;
+  src: url("/fonts/generic.woff2") format("woff2");
+}
 * {
   padding: 0;
   margin: 0;
+  font-family: Generic;
 }
 
 html {
@@ -160,32 +165,38 @@ html body {
   -o-object-fit: cover;
      object-fit: cover;
   transition: transform 0.6s cubic-bezier(0.19, 1, 0.22, 1);
+  filter: saturate(0);
 }
 .hero-card:hover img {
-  transform: scale(1.08);
+  transform: scale(1.04);
+  filter: saturate(1);
 }
 .hero-card .hero-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 40%, rgba(0, 0, 0, 0.6) 100%);
   pointer-events: none;
-  transition: opacity 0.4s ease;
+  transition: opacity 0.1s ease;
   z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
 }
 .hero-card:hover .hero-overlay {
   opacity: 0.8;
 }
 .hero-card .hero-text {
-  position: absolute;
   bottom: 2rem;
   left: 1.5rem;
   right: 1.5rem;
   z-index: 3;
   color: #fff;
+  text-align: center;
 }
 .hero-card .hero-text h3 {
-  font-size: 2rem;
-  font-weight: 600;
+  font-size: 1.8rem;
+  font-weight: 400;
+  letter-spacing: 0.1ch;
   margin: 0;
   position: relative;
   display: inline-block;

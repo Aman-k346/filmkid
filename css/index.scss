@@ -5,7 +5,7 @@
 * {
   padding: 0;
   margin: 0;
-font-family: Generic;
+  font-family: Generic;
 }
 
 html {
@@ -19,7 +19,7 @@ html {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(1, 1fr);
   height: 100vh;
   overflow: hidden;
 }
@@ -34,15 +34,15 @@ html {
     }
   }
 
-  -webkit-mask-image: url("/images/HomeMask.svg");
-  mask-image: url("/images/HomeMask.svg");
+  -webkit-mask-image: url("/images/HomeMask_Mobile.svg");
+  mask-image: url("/images/HomeMask_Mobile.svg");
   -webkit-mask-size: 100% 100%;
   mask-size: 100% 100%;
   -webkit-mask-repeat: no-repeat;
   mask-repeat: no-repeat;
   -webkit-mask-position: center;
   mask-position: center;
-  margin: 0 -8%;
+  margin: -0.7% 0%;
 
   img {
     position: absolute;
@@ -57,7 +57,6 @@ html {
   &:hover img {
     transform: scale(1.04);
     filter: saturate(1);
-
   }
 
   .hero-overlay {
@@ -87,7 +86,7 @@ html {
     h3 {
       font-size: 1.8rem;
       font-weight: 400;
-      letter-spacing: .1ch;
+      letter-spacing: 0.1ch;
       margin: 0;
       position: relative;
       display: inline-block;

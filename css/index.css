@@ -18,7 +18,7 @@ html body {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(1, 1fr);
   height: 100vh;
   overflow: hidden;
 }
@@ -27,15 +27,15 @@ html body {
   position: relative;
   overflow: hidden;
   cursor: pointer;
-  -webkit-mask-image: url("/images/HomeMask.svg");
-  mask-image: url("/images/HomeMask.svg");
+  -webkit-mask-image: url("/images/HomeMask_Mobile.svg");
+  mask-image: url("/images/HomeMask_Mobile.svg");
   -webkit-mask-size: 100% 100%;
   mask-size: 100% 100%;
   -webkit-mask-repeat: no-repeat;
   mask-repeat: no-repeat;
   -webkit-mask-position: center;
   mask-position: center;
-  margin: 0 -8%;
+  margin: -0.7% 0%;
 }
 .hero-card:nth-child(1) {
   z-index: 400;

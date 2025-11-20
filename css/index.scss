@@ -1,7 +1,31 @@
+/* Cactus Jack Font */
 @font-face {
-  font-family: Generic;
-  src: url("/fonts/generic.woff2") format("woff2");
+    font-family: "CactusJack";
+    src: url("../fonts/cactus-jack.woff2") format("woff2");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
 }
+
+/* Generic Font */
+@font-face {
+    font-family: "Generic";
+    src: url("../fonts/generic.woff2") format("woff2");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Grotesk Font */
+@font-face {
+    font-family: "Grotesk";
+    src: url("../fonts/grotesk.woff2") format("woff2");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+
 * {
   padding: 0;
   margin: 0;
@@ -18,8 +42,11 @@ html {
 }
 
 .hero-grid {
-  display: grid;
-  grid-template-columns: repeat(1, 1fr);
+  // display: grid;
+  // grid-template-columns: repeat(1, 1fr);
+
+  display: flex;
+  flex-direction: column;
   height: 100vh;
   overflow: hidden;
 }
@@ -34,6 +61,7 @@ html {
     }
   }
 
+  height: 100%;
   -webkit-mask-image: url("/images/HomeMask_Mobile.svg");
   mask-image: url("/images/HomeMask_Mobile.svg");
   -webkit-mask-size: 100% 100%;
@@ -42,7 +70,7 @@ html {
   mask-repeat: no-repeat;
   -webkit-mask-position: center;
   mask-position: center;
-  margin: -0.7% 0%;
+  margin: -1.4% 0%;
 
   img {
     position: absolute;

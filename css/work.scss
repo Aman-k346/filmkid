@@ -239,11 +239,17 @@ main {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 1.4rem;
-  max-width: 90%;
+  max-width: 1200px;
   margin: 6rem auto;
+
 }
 
 
+@media screen and (max-width:1200px) {
+  #portfolio{
+    max-width: 80%;
+  }
+}
 @media screen and (max-width: 750px) {
   #portfolio {
     grid-template-columns: 1fr;

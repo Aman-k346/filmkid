@@ -1,4 +1,3 @@
-@charset "UTF-8";
 /* Cactus Jack Font */
 @font-face {
   font-family: "CactusJack";
@@ -143,23 +142,17 @@ main #hero .Overlay .middle p {
   height: 450px;
   overflow: hidden;
   border-radius: 14px;
-  margin: auto;
   background: #000;
-  /* RANGE SLIDER */
 }
 .comparison-slider .ba-image {
   position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
+  inset: 0;
 }
 .comparison-slider .ba-image img {
   width: 100%;
   height: 100%;
   -o-object-fit: cover;
      object-fit: cover;
-  display: block;
 }
 .comparison-slider .ba-image .label {
   position: absolute;
@@ -169,64 +162,43 @@ main #hero .Overlay .middle p {
   color: #fff;
   font-size: 16px;
   border-radius: 6px;
-  letter-spacing: 0.5px;
   -webkit-user-select: none;
      -moz-user-select: none;
           user-select: none;
-  transition: opacity 0.2s ease;
-}
-.comparison-slider .before {
-  z-index: 1;
+  pointer-events: none;
 }
 .comparison-slider .before .before-label {
   left: 20px;
 }
-.comparison-slider .after {
-  z-index: 2;
-  clip-path: inset(0 0 0 50%);
-}
 .comparison-slider .after .after-label {
   right: 20px;
 }
+.comparison-slider .after {
+  clip-path: inset(0 0 0 30%);
+  z-index: 5;
+}
+.comparison-slider .before {
+  z-index: 1;
+}
+.comparison-slider .handle {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 4px;
+  height: 100%;
+  background: #ffffff;
+  border-left: 2px solid rgba(0, 0, 0, 0.4);
+  border-right: 2px solid rgba(0, 0, 0, 0.4);
+  transform: translateX(-50%);
+  z-index: 30;
+  pointer-events: none;
+}
 .comparison-slider .slider {
   position: absolute;
-  bottom: 0;
-  left: 0;
+  inset: 0;
   width: 100%;
-  -webkit-appearance: none;
-     -moz-appearance: none;
-          appearance: none;
-  height: 6px;
-  background: transparent;
-  z-index: 5;
-  cursor: pointer;
-  /* Thumb (the draggable circle) */
-}
-.comparison-slider .slider::-webkit-slider-thumb {
-  -webkit-appearance: none;
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  background: #fff;
-  border: 2px solid #333;
-  cursor: grab;
-}
-.comparison-slider .slider::-moz-range-thumb {
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  background: #fff;
-  border: 2px solid #333;
-  cursor: grab;
-}
-
-/* DYNAMIC BEHAVIOR — apply class via JS */
-.comparison-slider[data-slider] .after {
-  clip-path: inset(0 calc(100% - attr(data-slider percentage)) 0 0);
-}
-.comparison-slider[data-slider] .before-label {
-  opacity: calc((100 - attr(data-slider percentage)) / 100);
-}
-.comparison-slider[data-slider] .after-label {
-  opacity: calc(attr(data-slider percentage) / 100);
+  height: 100%;
+  opacity: 0;
+  cursor: col-resize;
+  z-index: 20;
 }/*# sourceMappingURL=work.css.map */

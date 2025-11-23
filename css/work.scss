@@ -157,7 +157,6 @@ main {
 
 
 
-
 .comparison-slider {
   position: relative;
   width: 100%;
@@ -165,100 +164,69 @@ main {
   height: 450px;
   overflow: hidden;
   border-radius: 14px;
-  margin: auto;
   background: #000;
 
   .ba-image {
     position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
+    inset: 0;
 
     img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      display: block;
     }
 
     .label {
       position: absolute;
       top: 20px;
       padding: 6px 14px;
-      background: rgba(0,0,0,0.5);
+      background: rgba(0, 0, 0, 0.5);
       color: #fff;
       font-size: 16px;
       border-radius: 6px;
-      letter-spacing: 0.5px;
       user-select: none;
-      transition: opacity 0.2s ease;
+      pointer-events: none;
     }
+  }
+
+  .before .before-label {
+    left: 20px;
+  }
+
+  .after .after-label {
+    right: 20px;
+  }
+
+  .after {
+    clip-path: inset(0 0 0 30%); 
+    z-index: 5;
   }
 
   .before {
     z-index: 1;
-
-    .before-label {
-      left: 20px;
-    }
   }
 
-  .after {
-    z-index: 2;
-    clip-path: inset(0 0 0 50%);
-
-    .after-label {
-      right: 20px;
-    }
+  .handle {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 4px;
+    height: 100%;
+    background: #ffffff;
+    border-left: 2px solid rgba(0, 0, 0, 0.4);
+    border-right: 2px solid rgba(0, 0, 0, 0.4);
+    transform: translateX(-50%);
+    z-index: 30;
+    pointer-events: none;
   }
 
-  /* RANGE SLIDER */
   .slider {
     position: absolute;
-    bottom: 0;
-    left: 0;
+    inset: 0;
     width: 100%;
-    appearance: none;
-    height: 6px;
-    background: transparent;
-    z-index: 5;
-    cursor: pointer;
-
-    /* Thumb (the draggable circle) */
-    &::-webkit-slider-thumb {
-      -webkit-appearance: none;
-      width: 24px;
-      height: 24px;
-      border-radius: 50%;
-      background: #fff;
-      border: 2px solid #333;
-      cursor: grab;
-    }
-
-    &::-moz-range-thumb {
-      width: 24px;
-      height: 24px;
-      border-radius: 50%;
-      background: #fff;
-      border: 2px solid #333;
-      cursor: grab;
-    }
-  }
-}
-
-/* DYNAMIC BEHAVIOR — apply class via JS */
-.comparison-slider[data-slider] {
-  .after {
-    clip-path: inset(0 calc(100% - attr(data-slider percentage)) 0 0);
-  }
-
-  // Hide labels when they cross past the slider line
-  .before-label {
-    opacity: calc((100 - attr(data-slider percentage)) / 100);
-  }
-
-  .after-label {
-    opacity: calc(attr(data-slider percentage) / 100);
+    height: 100%;
+    opacity: 0;
+    cursor: col-resize;
+    z-index: 20;
   }
 }

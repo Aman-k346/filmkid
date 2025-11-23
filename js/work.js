@@ -1,18 +1,18 @@
-const $slider = $('.comparison-slider .slider');
-const $container = $('.comparison-slider');
-const $after = $container.find('.after');
-const $handle = $container.find('.handle');
+$('.comparison-slider').each(function () {
+    const $container = $(this);
+    const $slider = $container.find('.slider');
+    const $after = $container.find('.after');
+    const $handle = $container.find('.handle');
 
-$slider.on('input', function () {
-  const val = $(this).val();
+    $slider.on('input', function () {
+        const val = $(this).val();
 
-  $after.css('clip-path', `inset(0 0 0 ${val}%)`);
+        $after.css('clip-path', `inset(0 0 0 ${val}%)`);
 
-  $handle.css('left', `${val}%`);
-});
+        $handle.css('left', `${val}%`);
+    });
 
-$(document).ready(function () {
-  const initial = $slider.val();
-  $after.css('clip-path', `inset(0 0 0 ${initial}%)`);
-  $handle.css('left', `${initial}%`);
+    const initial = $slider.val();
+    $after.css('clip-path', `inset(0 0 0 ${initial}%)`);
+    $handle.css('left', `${initial}%`);
 });

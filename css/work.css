@@ -169,9 +169,15 @@ main #hero .Overlay .middle p {
 }
 .comparison-slider .before .before-label {
   left: 20px;
+  font-family: "CactusJack", sans-serif !important;
+  font-weight: 600;
+  font-size: 1.2rem;
 }
 .comparison-slider .after .after-label {
   right: 20px;
+  font-family: "CactusJack", sans-serif !important;
+  font-weight: 600;
+  font-size: 1.2rem;
 }
 .comparison-slider .after {
   clip-path: inset(0 0 0 30%);

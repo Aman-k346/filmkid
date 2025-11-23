@@ -191,10 +191,16 @@ main {
 
   .before .before-label {
     left: 20px;
+    font-family: "CactusJack", sans-serif !important;
+    font-weight: 600;
+    font-size: 1.2rem;
   }
 
   .after .after-label {
     right: 20px;
+    font-family: "CactusJack", sans-serif !important;
+    font-weight: 600;
+    font-size: 1.2rem;
   }
 
   .after {

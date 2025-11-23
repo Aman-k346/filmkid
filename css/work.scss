@@ -147,24 +147,22 @@ main {
       }
     }
 
-    p{
+    p {
       font-size: 0.9rem !important;
       max-width: 300px !important;
     }
   }
 }
 
-
-
-
 .comparison-slider {
   position: relative;
   width: 100%;
   max-width: 800px;
-  height: 450px;
+  height: 100%;
   overflow: hidden;
-  border-radius: 14px;
+  border-radius: 0.5rem;
   background: #000;
+  aspect-ratio: 16/9 !important;
 
   .ba-image {
     position: absolute;
@@ -204,7 +202,7 @@ main {
   }
 
   .after {
-    clip-path: inset(0 0 0 30%); 
+    clip-path: inset(0 0 0 30%);
     z-index: 5;
   }
 
@@ -234,5 +232,21 @@ main {
     opacity: 0;
     cursor: col-resize;
     z-index: 20;
+  }
+}
+
+#portfolio {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.4rem;
+  max-width: 90%;
+  margin: 6rem auto;
+}
+
+
+@media screen and (max-width: 750px) {
+  #portfolio {
+    grid-template-columns: 1fr;
+    margin: 3rem auto;
   }
 }

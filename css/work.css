@@ -1,7 +1,32 @@
+/* Cactus Jack Font */
+@font-face {
+  font-family: "CactusJack";
+  src: url("../fonts/cactus-jack.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+/* Generic Font */
+@font-face {
+  font-family: "Generic";
+  src: url("../fonts/generic.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+/* Grotesk Font */
+@font-face {
+  font-family: "Grotesk";
+  src: url("../fonts/grotesk.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: Grotesk, sans-serif;
 }
 
 main {
@@ -53,16 +78,20 @@ main #hero .Overlay .middle {
   align-items: center;
 }
 main #hero .Overlay .middle .top h1 {
-  font-size: 5.4rem;
+  font-size: 5rem;
   font-weight: 700;
+  font-family: "Generic", sans-serif;
+  line-height: 1;
 }
 main #hero .Overlay .middle .top h4 {
-  font-size: 1.8rem;
-  text-transform: uppercase;
+  font-size: 2.2rem;
   letter-spacing: 2px;
   opacity: 0.95;
   font-weight: 600;
   margin: 0;
+  line-height: 1;
+  font-family: "CactusJack", cursive !important;
+  -webkit-text-stroke: 0.5px;
 }
 main #hero .Overlay .middle .center {
   display: flex;
@@ -72,16 +101,32 @@ main #hero .Overlay .middle .center {
 main #hero .Overlay .middle .center .btn {
   display: inline-block;
   color: #fff;
-  padding: 1rem 1.6rem;
+  padding: 0.8rem 1.6rem;
   text-decoration: none;
-  font-size: 1rem;
+  font-size: 1.4rem;
   pointer-events: auto;
   background: #1967d2;
+  letter-spacing: -1px;
+  font-weight: 600;
   border-radius: 0.5rem;
+  font-family: "CactusJack", cursive !important;
 }
 main #hero .Overlay .middle p {
   font-size: 1rem;
   max-width: 60ch;
   text-align: center;
   opacity: 0.95;
+}
+
+@media screen and (max-width: 700px) {
+  #hero .Overlay .middle .top h1 {
+    font-size: 3rem !important;
+  }
+  #hero .Overlay .middle .top h4 {
+    font-size: 1.2rem !important;
+  }
+  #hero .Overlay .middle p {
+    font-size: 0.9rem !important;
+    max-width: 300px !important;
+  }
 }/*# sourceMappingURL=work.css.map */

@@ -1,3 +1,4 @@
+@charset "UTF-8";
 /* Cactus Jack Font */
 @font-face {
   font-family: "CactusJack";
@@ -110,6 +111,11 @@ main #hero .Overlay .middle .center .btn {
   font-weight: 600;
   border-radius: 0.5rem;
   font-family: "CactusJack", cursive !important;
+  -webkit-text-stroke: 0.5px;
+  transition: background 0.3s ease;
+}
+main #hero .Overlay .middle .center .btn:hover, main #hero .Overlay .middle .center .btn:focus {
+  background: #0049b5;
 }
 main #hero .Overlay .middle p {
   font-size: 1rem;
@@ -129,4 +135,98 @@ main #hero .Overlay .middle p {
     font-size: 0.9rem !important;
     max-width: 300px !important;
   }
+}
+.comparison-slider {
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+  height: 450px;
+  overflow: hidden;
+  border-radius: 14px;
+  margin: auto;
+  background: #000;
+  /* RANGE SLIDER */
+}
+.comparison-slider .ba-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.comparison-slider .ba-image img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  display: block;
+}
+.comparison-slider .ba-image .label {
+  position: absolute;
+  top: 20px;
+  padding: 6px 14px;
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  font-size: 16px;
+  border-radius: 6px;
+  letter-spacing: 0.5px;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+  transition: opacity 0.2s ease;
+}
+.comparison-slider .before {
+  z-index: 1;
+}
+.comparison-slider .before .before-label {
+  left: 20px;
+}
+.comparison-slider .after {
+  z-index: 2;
+  clip-path: inset(0 0 0 50%);
+}
+.comparison-slider .after .after-label {
+  right: 20px;
+}
+.comparison-slider .slider {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  -webkit-appearance: none;
+     -moz-appearance: none;
+          appearance: none;
+  height: 6px;
+  background: transparent;
+  z-index: 5;
+  cursor: pointer;
+  /* Thumb (the draggable circle) */
+}
+.comparison-slider .slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid #333;
+  cursor: grab;
+}
+.comparison-slider .slider::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid #333;
+  cursor: grab;
+}
+
+/* DYNAMIC BEHAVIOR — apply class via JS */
+.comparison-slider[data-slider] .after {
+  clip-path: inset(0 calc(100% - attr(data-slider percentage)) 0 0);
+}
+.comparison-slider[data-slider] .before-label {
+  opacity: calc((100 - attr(data-slider percentage)) / 100);
+}
+.comparison-slider[data-slider] .after-label {
+  opacity: calc(attr(data-slider percentage) / 100);
 }/*# sourceMappingURL=work.css.map */

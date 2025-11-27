@@ -1,37 +1,3 @@
-/* Cactus Jack Font */
-@font-face {
-  font-family: "ManicFont";
-  src: url("../fonts/MANIC.otf");
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "ManicFont_1";
-  src: url("../fonts/MANIC-Alternates1.otf");
-}
-@font-face {
-  font-family: "ManicFont_2";
-  src: url("../fonts/MANIC-Alternates2.otf");
-}
-@font-face {
-  font-family: "ManicFont_3";
-  src: url("../fonts/MANIC-Alternates3.otf");
-}
-@font-face {
-  font-family: "Generic";
-  src: url("../fonts/generic.woff2") format("woff2");
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Grotesk";
-  src: url("../fonts/grotesk.woff2") format("woff2");
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
-}
 * {
   padding: 0;
   margin: 0;

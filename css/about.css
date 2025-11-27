@@ -1,1 +1,31 @@
-/*# sourceMappingURL=about.css.map */
+/* Cactus Jack Font */
+@font-face {
+  font-family: "CactusJack";
+  src: url("../fonts/cactus-jack.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+/* Generic Font */
+@font-face {
+  font-family: "Generic";
+  src: url("../fonts/generic.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+/* Grotesk Font */
+@font-face {
+  font-family: "Grotesk";
+  src: url("../fonts/grotesk.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Grotesk", cursive;
+  font-size: 100px;
+}/*# sourceMappingURL=about.css.map */

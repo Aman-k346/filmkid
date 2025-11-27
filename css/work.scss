@@ -161,7 +161,6 @@ main {
   height: 100%;
   overflow: hidden;
   border-radius: 0.5rem;
-  background: #000;
   aspect-ratio: 16/9 !important;
 
   .ba-image {
@@ -241,12 +240,10 @@ main {
   gap: 1.4rem;
   max-width: 1200px;
   margin: 6rem auto;
-
 }
 
-
-@media screen and (max-width:1200px) {
-  #portfolio{
+@media screen and (max-width: 1200px) {
+  #portfolio {
     max-width: 80%;
   }
 }

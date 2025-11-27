@@ -142,7 +142,6 @@ main #hero .Overlay .middle p {
   height: 100%;
   overflow: hidden;
   border-radius: 0.5rem;
-  background: #000;
   aspect-ratio: 16/9 !important;
 }
 .comparison-slider .ba-image {

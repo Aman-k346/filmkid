@@ -4,18 +4,66 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>about</title>
+    <link rel="stylesheet" href="./css/default.css" />
+    <link rel="stylesheet" href="./css/work.css" />
+
     <link rel="stylesheet" href="./css/about.css" />
   </head>
   <body>
+    <header class="navbar">
+      <div class="navbar-container">
+        <div class="logo">nc.Visuals</div>
+
+        <nav class="nav-links">
+          <a href="#blog">Blog</a>
+          <a href="/work.html">Work</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </header>
+
     <main>
       <section id="hero">
-       <div class="Overlay">
-        <div class="h1">
-            nc.Visuals
+        <video
+          class="bg-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          poster="./media/clip-poster.jpg"
+        >
+          <source src="./media/work.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+
+        <div class="Overlay">
+          <div class="middle">
+            <div class="top">
+              <h1>nc.Visuals</h1>
+              <h4>VISUAL ARTIST</h4>
+            </div>
+
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque
+              doloribus, numquam dicta provident reiciendis, aperiam adipisci
+              labore accusamus, consequatur ipsa nobis quisquam eius autem
+              pariatur. Laboriosam, doloremque dolorum! Perferendis, quasi!
+            </p>
+            <div class="btn-group">
+              <a href="https://www.instagram.com/nc.visuals/" class="btn">INSTAGRAM</a>
+              <a href="mailto:nc.visuals@example.com" class="btn">MAIL</a>
+            </div>
+          </div>
+
+          
         </div>
-       </div>
       </section>
-      
     </main>
 
     <script

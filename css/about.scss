@@ -1,34 +1,44 @@
-/* Cactus Jack Font */
-@font-face {
-  font-family: "CactusJack";
-  src: url("../fonts/cactus-jack.woff2") format("woff2");
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
+.middle{
+    display: flex;
+    flex-direction: column;
+    gap: 0 !important;
+    align-items: center;
+    
+    .top {
+        h1 {
+        font-size: 5rem;
+        font-weight: 700;
+        font-family: "Generic", sans-serif;
+        line-height: 1;
+        }
+    
+        h4 {
+        font-size: 2.2rem;
+        letter-spacing: 2px;
+        opacity: 0.95;
+        font-weight: 400;
+        margin: 0;
+        line-height: 1;
+    
+        font-family: "CactusJack", cursive !important;
+        -webkit-text-stroke: 0.5px;
+        }
+    }
+    
+    .center {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 2rem;
+    }
+    
+    p {
+        font-size: 1rem;
+        max-width: 60ch;
+        text-align: center;
+        opacity: 0.95;
+    }
 }
 
-/* Generic Font */
-@font-face {
-  font-family: "Generic";
-  src: url("../fonts/generic.woff2") format("woff2");
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
-}
-
-/* Grotesk Font */
-@font-face {
-  font-family: "Grotesk";
-  src: url("../fonts/grotesk.woff2") format("woff2");
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
-}
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: "Grotesk", cursive;
-  font-size: 100px;
+.btn-group{
+    margin-top: 2rem;
 }

@@ -80,7 +80,7 @@ main {
         .top {
           h1 {
             font-size: 5rem;
-            font-weight: 700;
+            font-weight: 100;
             font-family: "Generic", sans-serif;
             line-height: 1;
           }
@@ -102,27 +102,6 @@ main {
           display: flex;
           justify-content: center;
           margin-bottom: 2rem;
-
-          .btn {
-            display: inline-block;
-            color: #fff;
-            padding: 0.8rem 1.6rem;
-            text-decoration: none;
-            font-size: 1.4rem;
-            pointer-events: auto;
-            background: #1967d2;
-            letter-spacing: -1px;
-            font-weight: 600;
-            border-radius: 0.5rem;
-            font-family: "CactusJack", cursive !important;
-            -webkit-text-stroke: 0.5px;
-            transition: background 0.3s ease;
-
-            &:hover,
-            &:focus {
-              background: #0049b5;
-            }
-          }
         }
 
         p {
@@ -253,3 +232,42 @@ main {
     margin: 3rem auto;
   }
 }
+
+.btn-group {
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  border-radius: 1rem;
+  background: #1967d2;
+  position: relative;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    color: #fff;
+    padding: 0.8rem 1.6rem;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 400;
+    pointer-events: auto;
+    font-family: "CactusJack", cursive !important;
+    -webkit-text-stroke: 0.5px;
+    position: relative;
+    letter-spacing: 4px;
+
+    &::after {
+      content: "•";
+      margin-left: 1.2rem;
+      margin-right: -1.2rem;
+      font-size: 1.1rem;
+      color: #fff;
+    }
+
+    &:last-child::after {
+      content: "";
+      margin: 0;
+    }
+  }
+}
+
+

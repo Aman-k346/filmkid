@@ -125,7 +125,6 @@ main #hero .Overlay .middle p {
   height: 100%;
   overflow: hidden;
   border-radius: 0.5rem;
-  aspect-ratio: 16/9 !important;
 }
 .comparison-slider .ba-image {
   position: absolute;
@@ -195,14 +194,14 @@ main #hero .Overlay .middle p {
 #portfolio {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 1.4rem;
+  gap: 1rem;
   max-width: 1200px;
-  margin: 6rem auto;
+  margin: 5rem auto;
 }
 
 @media screen and (max-width: 1200px) {
   #portfolio {
-    max-width: 80%;
+    max-width: 90%;
   }
 }
 @media screen and (max-width: 750px) {
@@ -243,4 +242,22 @@ main #hero .Overlay .middle p {
 .btn-group a:last-child::after {
   content: "";
   margin: 0;
+}
+
+#Fitness {
+  background: rgba(221, 221, 221, 0.411);
+  padding-top: 6rem;
+}
+#Fitness .container {
+  display: flex;
+  flex-direction: column;
+  align-items: first baseline;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: left;
+}
+@media screen and (max-width: 1200px) {
+  #Fitness .container {
+    max-width: 95%;
+  }
 }/*# sourceMappingURL=work.css.map */

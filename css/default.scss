@@ -74,7 +74,7 @@
     background-color: #2e63c7;
     border-radius: 0.61rem;
 
-    .dot{
+    .dot {
       display: none;
     }
     a {
@@ -144,7 +144,6 @@
       justify-content: space-between; // responsive spacing
       width: 100%;
 
-
       a {
         color: white;
         text-decoration: none;
@@ -208,3 +207,49 @@
     }
   }
 }
+
+.PaperBorder {
+  overflow: hidden;
+  -webkit-mask-image: url("/images/Mask_rotate.svg");
+  mask-image: url("/images/Mask_rotate.svg");
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 400%;
+  mask-position: 0% 0%;
+}
+
+.PaperBorder {
+  padding: 2rem;
+  background-color: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+
+  h2 {
+    font-family: "ManicFont_1";
+    color: #333;
+    margin-bottom: 1rem;
+  }
+
+  p {
+    font-family: "Generic";
+    color: #666;
+    margin-bottom: 1.5rem;
+    line-height: 1.5;
+  }
+
+  .buy-now {
+    background-color: #2e63c7;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+
+    &:hover {
+      background-color: #1f4a9e;
+    }
+  }
+}
+
+

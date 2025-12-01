@@ -140,7 +140,6 @@ main {
   height: 100%;
   overflow: hidden;
   border-radius: 0.5rem;
-  aspect-ratio: 16/9 !important;
 
   .ba-image {
     position: absolute;
@@ -216,14 +215,14 @@ main {
 #portfolio {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 1.4rem;
+  gap: 1rem;
   max-width: 1200px;
-  margin: 6rem auto;
+  margin: 5rem auto;
 }
 
 @media screen and (max-width: 1200px) {
   #portfolio {
-    max-width: 80%;
+    max-width: 90%;
   }
 }
 @media screen and (max-width: 750px) {
@@ -270,4 +269,22 @@ main {
   }
 }
 
+#Fitness {
+  background: rgba(221, 221, 221, 0.411);
+  padding-top: 6rem;
 
+  .container {
+    display: flex;
+    flex-direction: column;
+    align-items: first baseline;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: left;
+
+    @media screen and (max-width: 1200px) {
+      & {
+        max-width: 95%;
+      }
+    }
+  }
+}

@@ -180,4 +180,45 @@
 }
 .navbar .hamburger.active span:nth-child(3) {
   transform: translateY(-9px) rotate(-45deg);
+}
+
+.PaperBorder {
+  overflow: hidden;
+  -webkit-mask-image: url("/images/Mask_rotate.svg");
+  mask-image: url("/images/Mask_rotate.svg");
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 400%;
+  -webkit-mask-position: 0% 0%;
+          mask-position: 0% 0%;
+}
+
+.PaperBorder {
+  padding: 2rem;
+  background-color: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+.PaperBorder h2 {
+  font-family: "ManicFont_1";
+  color: #333;
+  margin-bottom: 1rem;
+}
+.PaperBorder p {
+  font-family: "Generic";
+  color: #666;
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+.PaperBorder .buy-now {
+  background-color: #2e63c7;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.PaperBorder .buy-now:hover {
+  background-color: #1f4a9e;
 }/*# sourceMappingURL=default.css.map */

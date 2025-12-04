@@ -215,7 +215,7 @@ main #hero .Overlay .middle p {
   justify-content: center;
   gap: 0;
   border-radius: 1rem;
-  background: #1967d2;
+  background: var(--primary-color);
   position: relative;
 }
 .btn-group a {

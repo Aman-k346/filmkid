@@ -38,8 +38,8 @@
   font-display: swap;
 }
 
-*{
-  --primary-color: #FF252C;
+* {
+  --primary-color: #ff252c;
 }
 .navbar {
   width: 100%;
@@ -51,9 +51,8 @@
   z-index: 100;
 
   .navbar-container {
-    max-width: 98%;
+    max-width: 90%;
     margin: 0 auto;
-    padding: 0 20px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -76,6 +75,15 @@
     gap: 2rem;
     background-color: var(--primary-color);
     border-radius: 0.61rem;
+
+    @media screen and (max-width: 769px) {
+      gap: 1%;
+    }
+
+    @media screen and (max-width: 340px) {
+      gap: 1%;
+      flex-direction: column;
+    }
 
     .dot {
       display: none;
@@ -131,12 +139,12 @@
   @media (max-width: 768px) {
     .nav-links {
       position: absolute;
-      top: 7vh;
+      top: 4.6rem;
       right: 0;
       left: 0;
-      background: #2e63c7;
+      background: var(--primary-color);
       width: 100%;
-      max-width: 95%;
+      max-width: 90%;
       margin: 0 auto;
       display: none;
     }
@@ -173,6 +181,10 @@
         align-items: center;
         justify-content: center;
         pointer-events: none; // dot isn't clickable
+
+        @media screen and (max-width: 340px) {
+display: none;          
+        }
       }
 
       /* last dot not needed */
@@ -255,53 +267,53 @@
   }
 }
 
-
-
-
-		body::after {
-		content:"";
-		z-index: 30000;
-		opacity: .07;
-		background-image: url("//filmkid.com/cdn/shop/t/2/assets/noise.gif?v=33472337883415197021750442207");
-		background-position: 0 0;
-		background-size: 80px 80px;
-		background-attachment: scroll;
-		width: 100%;
-		height: 100%;
-		position: fixed;
-		inset: 0;
-		pointer-events: none;
-		}
-		@keyframes animateGrain{
-		0%, 100% { transform:translate(0, 0) }
-		10%{
-		transform:translate(-5%,-10%)
-		}
-		20%{
-		transform:translate(-15%,-20%)
-		}
-		30%{
-		transform:translate(-5%,-10%)
-		}
-		40%{
-		transform:translate(-15%,-20%)
-		}
-		50%{
-		transform:translate(-5%,-10%)
-		}
-		60%{
-		transform:translate(-15%,-20%)
-		}
-		70%{
-		transform:translate(-5%,-10%)
-		}
-		80%{
-		transform:translate(-15%,-20%)
-		}
-		90%{
-		transform:translate(-5%,-10%)
-		}
-		100%{
-		transform:translate(-15%,-20%)
-		}
-		}
+body::after {
+  content: "";
+  z-index: 30000;
+  opacity: 0.07;
+  background-image: url("//filmkid.com/cdn/shop/t/2/assets/noise.gif?v=33472337883415197021750442207");
+  background-position: 0 0;
+  background-size: 80px 80px;
+  background-attachment: scroll;
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+@keyframes animateGrain {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  10% {
+    transform: translate(-5%, -10%);
+  }
+  20% {
+    transform: translate(-15%, -20%);
+  }
+  30% {
+    transform: translate(-5%, -10%);
+  }
+  40% {
+    transform: translate(-15%, -20%);
+  }
+  50% {
+    transform: translate(-5%, -10%);
+  }
+  60% {
+    transform: translate(-15%, -20%);
+  }
+  70% {
+    transform: translate(-5%, -10%);
+  }
+  80% {
+    transform: translate(-15%, -20%);
+  }
+  90% {
+    transform: translate(-5%, -10%);
+  }
+  100% {
+    transform: translate(-15%, -20%);
+  }
+}

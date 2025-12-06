@@ -34,7 +34,7 @@
   font-display: swap;
 }
 * {
-  --primary-color: #FF252C;
+  --primary-color: #ff252c;
 }
 
 .navbar {
@@ -50,9 +50,8 @@
   /* ======== Hamburger Animation ======== */
 }
 .navbar .navbar-container {
-  max-width: 98%;
+  max-width: 90%;
   margin: 0 auto;
-  padding: 0 20px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -73,6 +72,17 @@
   gap: 2rem;
   background-color: var(--primary-color);
   border-radius: 0.61rem;
+}
+@media screen and (max-width: 769px) {
+  .navbar .nav-links {
+    gap: 1%;
+  }
+}
+@media screen and (max-width: 340px) {
+  .navbar .nav-links {
+    gap: 1%;
+    flex-direction: column;
+  }
 }
 .navbar .nav-links .dot {
   display: none;
@@ -119,12 +129,12 @@
 @media (max-width: 768px) {
   .navbar .nav-links {
     position: absolute;
-    top: 7vh;
+    top: 4.6rem;
     right: 0;
     left: 0;
-    background: #2e63c7;
+    background: var(--primary-color);
     width: 100%;
-    max-width: 95%;
+    max-width: 90%;
     margin: 0 auto;
     display: none;
   }
@@ -159,6 +169,13 @@
     justify-content: center;
     pointer-events: none;
   }
+}
+@media screen and (max-width: 768px) and (max-width: 340px) {
+  .navbar .nav-links.show .dot {
+    display: none;
+  }
+}
+@media (max-width: 768px) {
   .navbar .nav-links.show .dot:last-child {
     display: none;
   }

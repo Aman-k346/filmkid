@@ -247,11 +247,12 @@ main #hero .Overlay .middle p {
 #Fitness {
   background: rgba(221, 221, 221, 0.411);
   padding-top: 6rem;
+  padding-bottom: 4rem;
 }
 #Fitness .container {
   display: flex;
   flex-direction: column;
-  align-items: first baseline;
+  align-items: center;
   max-width: 1200px;
   margin: 0 auto;
   text-align: left;
@@ -260,4 +261,23 @@ main #hero .Overlay .middle p {
   #Fitness .container {
     max-width: 95%;
   }
+}
+
+.button-cta {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: var(--primary-color);
+  border: none;
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.4rem;
+  border-radius: 0.5rem;
+  font-family: "CactusJack", cursive !important;
+  -webkit-text-stroke: 0.5px;
+  transition: all 0.3s ease;
+}
+.button-cta:hover {
+  background-color: var(--primary-color);
+  scale: 1.05;
+  box-shadow: 0 4px 15px rgba(255, 37, 44, 0.4);
 }/*# sourceMappingURL=work.css.map */
